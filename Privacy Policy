@@ -1,0 +1,125 @@
+# LegionBot — Privacy Policy
+
+**Effective date:** December 8, 2026
+
+This policy explains what data LegionBot (the "Bot") collects, why, who it is shared with, how long it is kept and how to have it deleted. The Bot is run by the staff of the Astral Legion Discord server (the "Operators"). It should be read alongside the [Terms of Service](TERMS.md).
+
+## Summary
+
+- As a moderation bot, LegionBot **reads messages** in the server to enforce automod rules and log deleted and edited messages.
+- It stores moderation records, member profiles you fill in, and data from tickets, modmail, applications and other features you use.
+- A few optional features send text or voice audio to outside AI services: **Anthropic** (AI chat, AI automod, appeal triage) and **Deepgram** (voice captions).
+- Your data is not sold or used for advertising.
+- You can ask staff to see or delete your data. Some moderation records may be kept to protect the server.
+
+## 1. Data the Bot collects
+
+### Collected about every member
+
+| Data | Why |
+| --- | --- |
+| Discord user ID, server ID, and account creation date | To link records to you, and to flag very new accounts (anti-alt) |
+| Message content, attachments and timestamps, as messages are sent | To run automod, and to log deleted and edited messages for moderators |
+| Join, leave, role, nickname and ban events | To keep the moderation log and welcome new members |
+| Which invite link you joined with | Invite tracking |
+| Online status (counted only) | The online-member count shown in stats channels |
+| An empty member profile, created when you join | So profile features work for every member |
+
+**About message content:** the Bot keeps up to 5,000 recent messages **in memory only** so it can show moderators what a deleted or edited message said. That cache is cleared whenever the Bot restarts and is never written to disk. When a message is deleted or edited, its content may be posted to a staff-only log channel. The Bot does not keep a permanent archive of server messages.
+
+### Collected when you use a feature
+
+| Feature | Data stored |
+| --- | --- |
+| Moderation | Cases (action, reason, moderator, time), warnings, temporary bans, and staff notes about members |
+| Appeals | Your appeal text and the staff decision |
+| Member profile | Pronouns, bio, currently playing, timezone, region, platforms and DM preference, if you fill them in |
+| Birthdays | Your birthday month and day, if you register it |
+| Tickets and modmail | Your ticket and modmail messages. When a ticket closes, a transcript is posted to a staff-only channel |
+| Applications | Your answers and the staff decision |
+| Suggestions, polls, giveaways and LFG | Your submissions, votes and entries |
+| Reminders, AFK and scheduled messages | The text you enter, until it is used or expires |
+| Command usage | Which commands were used each day, and by which user IDs |
+
+### What the Bot does not collect
+
+- Email addresses, IP addresses, passwords or payment details.
+- Voice audio recordings. Captions are transcribed live and the audio is not saved (see section 2).
+
+## 2. Outside services
+
+The Bot sends data to these services only when the matching feature is used or switched on by staff:
+
+| Service | Feature | What is sent |
+| --- | --- | --- |
+| [Anthropic](https://www.anthropic.com/legal/privacy) (Claude AI) | `/util chat` | The question you type |
+| Anthropic | AI chat channel | Your message, plus up to the last 9 messages in that channel with the authors' display names |
+| Anthropic | AI automod | The text of each message checked, without your name or ID |
+| Anthropic | Appeal triage | The moderation action, its reason, your number of prior cases and your appeal text |
+| [Deepgram](https://deepgram.com/privacy) | Voice captions | Live audio of each person speaking in the captioned voice channel |
+| Twitch, YouTube, Steam, RSS feeds and game servers | Stream alerts, news feeds, server status | Public channel names, feed addresses and server addresses only; no member data |
+
+Voice captions are posted to a text channel with the speaker's display name. Server staff turn captions on for a specific voice channel.
+
+These services process data under their own privacy policies, linked above. The Operators do not control how they handle it.
+
+## 3. How the data is used
+
+Your data is used only to:
+
+- moderate the server and keep it safe, including automod, case records, appeals and anti-raid checks;
+- run the community features you use, such as tickets, modmail, profiles, applications, birthdays and giveaways;
+- send you DMs about moderation actions, appeals, applications, modmail replies and reminders you set;
+- understand which features are used, so the Bot can be improved;
+- fix bugs.
+
+## 4. Who can see it
+
+- **Other members** can see what features show publicly, such as your profile, birthday announcements, suggestions, giveaway wins and anything posted in public channels.
+- **Server staff** can see moderation records, staff notes, logs, tickets, modmail, applications and appeals, as their role requires.
+- **The Operators** can see all stored data.
+- **The outside services** in section 2 receive only what is listed there.
+- **Discord** processes all messages and interactions under its own [Privacy Policy](https://discord.com/privacy).
+
+The Operators do not sell, rent or share your data with anyone else, and do not use it for advertising.
+
+## 5. Storage and retention
+
+Data is stored on a private server run by the Operators, which only the Operators can access.
+
+| Data | Kept for |
+| --- | --- |
+| Recent-message cache | Until the Bot restarts (memory only, at most 5,000 messages) |
+| Moderation cases, warnings and staff notes | Kept as a permanent record, unless staff remove them |
+| Profiles, birthdays and preferences | Until you or staff remove them |
+| Tickets, modmail, applications and appeals | Kept as a record, unless staff remove them |
+| Reminders, AFK, LFG posts and scheduled messages | Until used or expired |
+| Command usage records | 60 days |
+| Daily backups | 7 days |
+| Error logs | Rotated by size; only the latest few files are kept |
+
+Log channels and ticket transcripts are Discord messages. They stay in Discord until staff delete them.
+
+## 6. Your choices
+
+- **Profile data:** edit or clear it at any time with `/member edit` and `/util birthday`.
+- **DMs:** you can block DMs from the server in Discord's privacy settings. You may then miss moderation notices and appeal options.
+- **AI features:** do not use `/util chat` or post in the AI chat channel if you do not want your words sent to Anthropic.
+- **Voice captions:** do not speak in a captioned voice channel if you do not want to be transcribed.
+- **See or delete your data:** ask server staff. Profile, birthday and feature data will be removed. Moderation records may be kept where they are needed to protect the server, for example a record of a ban. Backups are overwritten within 7 days.
+
+## 7. Children
+
+The Bot is intended only for users who meet the minimum age in [Discord's Terms of Service](https://discord.com/terms) for their country. If you believe a child under that age has used the Bot, contact staff and their data will be deleted.
+
+## 8. Security
+
+Data is stored on a private server that only the Operators can access. The Bot's credentials are kept separate from its data, and stored game-server passwords are encrypted. No system is perfectly secure, and the Operators cannot guarantee that data will never be lost or accessed without permission.
+
+## 9. Changes to this policy
+
+The Operators may update this policy. The effective date at the top shows when it last changed, and significant changes will be announced in the server.
+
+## 10. Contact
+
+For privacy questions or requests, contact the Astral Legion staff through the server's tickets or modmail.
