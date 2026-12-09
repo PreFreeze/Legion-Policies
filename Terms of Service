@@ -1,0 +1,66 @@
+**Effective date:** December 8, 2026
+
+These terms apply to LegionBot (the "Bot"), the moderation and community bot run for the Astral Legion Discord server. By using any of the Bot's commands, buttons or menus, or by taking part in a server where the Bot is active, you agree to these terms. If you do not agree, do not use the Bot.
+
+## 1. Who runs the Bot
+
+The Bot is a community project run by the staff of the Astral Legion Discord server (the "Operators"). It is not made, endorsed or supported by Discord Inc.
+
+## 2. Eligibility
+
+You must meet the minimum age set by [Discord's Terms of Service](https://discord.com/terms) in your country, and you must follow Discord's Terms of Service and [Community Guidelines](https://discord.com/guidelines) while using the Bot.
+
+## 3. What the Bot does
+
+The Bot provides moderation (warnings, timeouts, bans, automod and appeals), tickets, modmail, applications, member profiles, giveaways, game-server status, news feeds, stream alerts, voice captions, AI chat and other community tools. Server staff choose which features are switched on.
+
+## 4. Acceptable use
+
+You agree not to:
+
+1. Use the Bot to harass, threaten, impersonate or spam anyone, including through profiles, tickets, modmail, suggestions, applications, polls, reminders or AI chat.
+2. Submit false, abusive or bad-faith appeals, applications, tickets or modmail.
+3. Try to get around automod, moderation actions or channel restrictions, including through the Bot's features.
+4. Use the AI features to create content that breaks Discord's rules or the server's rules, or present AI output as a human's words or as staff decisions.
+5. Use alternate accounts to enter giveaways more than once or to get around a moderation action.
+6. Use scripts, self-bots or other automation to run commands or press buttons.
+7. Try to disrupt, overload, reverse-engineer or gain unauthorised access to the Bot or the systems it runs on.
+
+## 5. Moderation and appeals
+
+- Moderation actions are taken by server staff, or automatically by automod rules that staff configure. The Bot records each action as a case.
+- If you are warned, timed out or banned, the Bot may send you a DM with an option to appeal. You can also appeal your own cases with `/appeal`.
+- Appeals are always decided by a human moderator. If the AI triage feature is on, staff may see a short AI-written note about an appeal. That note is advisory only and never makes the decision.
+- Decisions by server staff are final.
+
+## 6. AI features
+
+Some features send text to Anthropic's Claude AI to generate a reply or classification. These are the `/util chat` command, the AI chat channel, AI automod and appeal triage. AI output can be wrong, incomplete or inappropriate. It is not advice, and it does not represent the views of the Operators or server staff. Do not share personal or sensitive information with the AI features. The [Privacy Policy](PRIVACY.md) explains what is sent.
+
+## 7. Voice captions
+
+When staff turn on captions in a voice channel, everyone speaking in that channel is transcribed and the captions are posted in a text channel. If you do not want to be captioned, do not speak in a captioned voice channel.
+
+## 8. Giveaways
+
+Giveaways are hosted by server staff or members, not by the Operators of the Bot. Winners are chosen at random by the Bot. Prizes are the responsibility of whoever hosts the giveaway. The Operators do not guarantee that any prize will be delivered, and may cancel or reroll a giveaway that was entered unfairly.
+
+## 9. Third-party content
+
+Game-server status, news feeds, Steam deals and stream alerts show information from third parties. The Bot does not control that content and does not guarantee that it is accurate or available.
+
+## 10. Enforcement
+
+If you break these terms or the server's rules, the Operators may, without notice, limit or block your use of the Bot, remove content you submitted through it, or take moderation action in the server.
+
+## 11. Availability and liability
+
+The Bot is provided **"as is" and "as available"**, without warranties of any kind. It may be offline, slow or lose data, including because of bugs, restarts or outages. The Operators are not responsible for any loss arising from use of the Bot, to the extent permitted by law.
+
+## 12. Changes to these terms
+
+The Operators may update these terms. The effective date at the top shows when they last changed, and significant changes will be announced in the server. Using the Bot after a change means you accept the updated terms.
+
+## 13. Contact
+
+For questions about these terms, contact the Astral Legion staff through the server's tickets or modmail.
